@@ -4,7 +4,7 @@ The ```WebSearch``` class allows for easy Google and Bing search engine scraping
 * ```search_query ('')``` - Search engine query.
 * ```timeout (30)``` - Max timeout before search is recalled.
 * ```conn_timeout (3)``` - Timeout per-request.
-* ```proxies ([])``` - Use proxies/ proxy rotation while spidering.
+* ```proxies ([])``` - Use proxies/ proxy rotation for each request while searching.
 
 ```python
 import threading
