@@ -23,3 +23,20 @@ TASER, or ***T**esting **A**nd **SE**ecurity **R**esource*, is a Python3 resourc
 * Implement concurrent web requests with threading or asyncio.
 * Uses Python logging to create custom console, file, and database loggers for various output formats.
 * Automatically detect Windows OS to control ANSI colored output, when using the Taser custom adapter.
+
+<br>
+
+## Installation Options
+### GitHub
+Install directly from GitHub for the latest code updates or improvements. 
+```bash
+git clone https://github.com/m8r0wn/taser
+cd taser
+python3 setup.py install
+```
+### PyPi
+Alternatively use Python3's pip command to install the latest release.
+```bash
+pip3 install taser
+```
+
