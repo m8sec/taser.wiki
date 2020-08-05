@@ -1,5 +1,5 @@
 # Creating a Spider
-Taser's web spider was designed to be fast and effective, yet modular to allow for easy customization. The follow provides two example of the the spider can be used:
+Taser's web spider was designed to be fast and effective, yet modular to allow for customization. The follow provides two example of the the spider can be used:
 * ```depth (2)``` - Max depth to spider on site.
 * ```timeout (30)``` - Max timeout before spider is recalled, use ```0``` for **No** timeout.
 * ```conn_timeout (3)``` - Timeout per-request.
