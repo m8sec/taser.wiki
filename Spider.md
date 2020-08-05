@@ -7,7 +7,6 @@ Taser's web spider was designed to be fast and effective, yet modular to allow f
 
 ### Standard Implementation 
 ```python
-```python
 import threading
 from time import sleep
 from taser.proto.http.spider import Spider
