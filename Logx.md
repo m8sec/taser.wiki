@@ -16,7 +16,7 @@ logger.fail('This bullet will show red')
 [+] This bullet will show green
 [-] This bullet will show red
 ```
-### Output Spacing
+### Output Formatting
 The default parameters for the ```setup_consoleLogger()``` function are shown in the previous example. One area to note is the ```spacers``` parameter. Users can provide an integer array and have their output spaced accordingly. This takes the spacers, in the order provided, and arranges text submitted as an array using ```{<#}```:
 
 ```python
