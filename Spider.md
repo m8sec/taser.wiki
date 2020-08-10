@@ -73,8 +73,5 @@ while threading.active_count() > 1:
     sleep(0.05)
 
 # ------ Output ------
-[URL] https://www.example.com => https://www.example.com/login
-[URL] https://www.example.com => https://www.example.com/Home
 [EMAIL] https://www.example.com => john.doe@example.com
-[SUBDOMAIN] https://www.example.com => https://account.example.com/
 ```
